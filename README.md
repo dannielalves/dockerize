@@ -34,10 +34,10 @@ Baixe a versão mais recente para o seu contêiner:
 
 ### Imagem-base Docker
 
-A imagem `jwilder/dockerize` é baseada em `gcr.io/distroless/static`. O dockerize já está instalado no `$PATH` e pode ser usado diretamente.
+A imagem `dannielalves/dockerize` é baseada em `gcr.io/distroless/static`. O dockerize já está instalado no `$PATH` e pode ser usado diretamente.
 
 ```Dockerfile
-FROM jwilder/dockerize
+FROM dannielalves/dockerize
 ...
 ENTRYPOINT dockerize ...
 ```
